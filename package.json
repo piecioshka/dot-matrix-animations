@@ -1,0 +1,14 @@
+{
+  "name": "dot-matrix-animations",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Gallery and generator of dot-matrix animations",
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "devDependencies": {
+    "prettier": "^3.6.0"
+  }
+}
