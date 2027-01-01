@@ -1,5 +1,7 @@
 # Dot Matrix Animations
 
+[![Nine of the animations playing side by side](docs/demo.gif)](https://piecioshka.github.io/dot-matrix-animations/)
+
 Fifty dot-matrix animations in one static page. The first one is a classic fireworks show; the other 49 are new scenes built on the same dots.
 
 ## Features
@@ -10,4 +12,4 @@ Fifty dot-matrix animations in one static page. The first one is a classic firew
 - 📱 App header, landscape, square and story formats
 - 🎬 Save as video or PNG, straight from the browser
 
-Open `index.html` in a browser. Development notes are in [CONTRIBUTING.md](CONTRIBUTING.md).
+See them all in the [live gallery](https://piecioshka.github.io/dot-matrix-animations/). Development notes are in [CONTRIBUTING.md](CONTRIBUTING.md).
